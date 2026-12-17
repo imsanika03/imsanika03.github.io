@@ -44,12 +44,22 @@ nav div{display:flex;gap:clamp(16px,2.4vw,34px)}
 @media(max-width:760px){.row{grid-template-columns:minmax(0,1fr)}}
 </style>
 <style>
-.social-links{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px clamp(20px,3vw,40px)}
+.social-links{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
 .social-links a{font-size:clamp(16px,1.6vw,22px);font-weight:500;text-decoration:none}
 .social-links a:hover{text-decoration:underline}
+.split{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:24px var(--g)}
+.mini-label{display:block;font-size:14px;font-weight:600;letter-spacing:-.02em;margin-bottom:14px}
+@media(max-width:760px){.split{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="row" id="socials"><h2>Socials</h2><div>
+<section class="row" id="about"><h2>About</h2><div class="split">
+<div>
+<p class="big">RL, Robotics, Vision</p>
+<p class="sub">I work on game-theoretic reinforcement learning, vision and robotics, and agentic systems. I graduated from Berkeley in 2025 with a bachelor’s in computer science, and was an undergraduate researcher at Berkeley Artificial Intelligence Research (BAIR). Outside of work, I enjoy chess, music, and time with friends and family. :)</p>
+</div>
+<div>
+<span class="mini-label">Socials</span>
 <ul class="social-links"><li><a href="https://www.linkedin.com/in/sanika-bharvirkar-9b2b84122/">LinkedIn</a></li><li><a href="https://scholar.google.com/citations?view_op=list_works&amp;hl=en&amp;user=FrXiVI8AAAAJ">Google Scholar</a></li><li><a href="https://github.com/imsanika03">GitHub</a></li><li><a href="https://x.com/sanikabhar">X</a></li></ul>
+</div>
 </div></section>
 
 <section class="row" id="industry"><h2>Industry</h2><div>
@@ -78,10 +88,6 @@ nav div{display:flex;gap:clamp(16px,2.4vw,34px)}
 <section class="row" id="teaching"><h2>Teaching</h2><div>
 <p class="big">CS184: Computer Graphics</p>
 <p class="sub">Undergraduate student instructor at UC Berkeley, summer 2025. <a href="https://cs184.eecs.berkeley.edu/su25/staff/">See the course staff</a></p></div></section>
-
-<section class="row tight" id="about"><h2>About</h2><div>
-<p class="big">RL, Robotics, Vision</p>
-<p class="sub">I work on game-theoretic reinforcement learning, vision and robotics, and agentic systems. I graduated from Berkeley in 2025 with a bachelor’s in computer science, and was an undergraduate researcher at Berkeley Artificial Intelligence Research (BAIR). Outside of work, I enjoy chess, music, and time with friends and family. :)</p></div></section>
 
 <style>
 footer{padding:clamp(60px,9vw,150px) var(--g) clamp(24px,3vw,44px);}
